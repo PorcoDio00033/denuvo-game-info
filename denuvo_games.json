@@ -753,8 +753,8 @@
       "hypervisor_available": false,
       "denuvo_assumption": false,
       "denuvo_assumption_desc": "Confirmed",
-      "crack_status": "fully_cracked",
-      "crack_status_desc": "latest update is cracked with all the DLC's",
+      "crack_status": "missing_updates",
+      "crack_status_desc": "all DLC's are cracked, but the latest patch is uncracked",
       "released": "2026-09-25T00:00:00Z",
       "cracked": "2026-11-11T00:00:00Z",
       "cracked_by": [
@@ -769,8 +769,8 @@
       "hypervisor_available": false,
       "denuvo_assumption": false,
       "denuvo_assumption_desc": "Confirmed",
-      "crack_status": "fully_cracked",
-      "crack_status_desc": "latest update is cracked with all the DLC's",
+      "crack_status": "missing_dlc",
+      "crack_status_desc": "the latest DLC or multiple ones are uncracked",
       "released": "2026-10-06T00:00:00Z",
       "cracked": "2026-11-12T00:00:00Z",
       "cracked_by": [
@@ -780,13 +780,29 @@
       "store_id": "4078430"
     },
     {
-      "name": "Phantom Blade Zero",
-      "normalized_name": "phantombladezero",
+      "name": "Final Fantasy Resonance",
+      "normalized_name": "finalfantasyresonance",
       "hypervisor_available": false,
       "denuvo_assumption": false,
       "denuvo_assumption_desc": "Confirmed",
       "crack_status": "fully_cracked",
       "crack_status_desc": "latest update is cracked with all the DLC's",
+      "released": "2026-10-22T00:00:00Z",
+      "cracked": "2026-12-09T00:00:00Z",
+      "cracked_by": [
+        "voices38"
+      ],
+      "store_link": "https://store.steampowered.com/app/3259780",
+      "store_id": "3259780"
+    },
+    {
+      "name": "Phantom Blade Zero",
+      "normalized_name": "phantombladezero",
+      "hypervisor_available": false,
+      "denuvo_assumption": false,
+      "denuvo_assumption_desc": "Confirmed",
+      "crack_status": "missing_updates",
+      "crack_status_desc": "all DLC's are cracked, but the latest patch is uncracked",
       "released": "2026-10-29T00:00:00Z",
       "cracked": "2026-11-22T00:00:00Z",
       "cracked_by": [
@@ -1887,19 +1903,6 @@
       "store_id": "3219030"
     },
     {
-      "name": "Final Fantasy Resonance",
-      "normalized_name": "finalfantasyresonance",
-      "hypervisor_available": true,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "released": "2026-10-22T00:00:00Z",
-      "bypassed_by": [
-        "Hypervisor workaround by ARTIFACT"
-      ],
-      "store_link": "https://store.steampowered.com/app/3259780",
-      "store_id": "3259780"
-    },
-    {
       "name": "Football Manager 27",
       "normalized_name": "footballmanager27",
       "hypervisor_available": true,
@@ -2104,22 +2107,6 @@
       "store_link": "Unavailable"
     },
     {
-      "name": "Star Wars: Battlefront",
-      "normalized_name": "starwarsbattlefront",
-      "hypervisor_available": false,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "crack_status": "fully_cracked",
-      "crack_status_desc": "latest update is cracked with all the DLC's",
-      "released": "2015-11-17T00:00:00Z",
-      "cracked": "2024-05-14T00:00:00Z",
-      "cracked_by": [
-        "DELUSIONAL"
-      ],
-      "store_link": "https://store.steampowered.com/app/1237980",
-      "store_id": "1237980"
-    },
-    {
       "name": "Unravel",
       "normalized_name": "unravel",
       "hypervisor_available": false,
@@ -2315,22 +2302,6 @@
       ],
       "store_link": "https://steampowered.com/app/458770",
       "store_id": "458770"
-    },
-    {
-      "name": "Battlefield 1",
-      "normalized_name": "battlefield1",
-      "hypervisor_available": false,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "crack_status": "missing_updates",
-      "crack_status_desc": "all DLC's are cracked, but the latest patch is uncracked",
-      "released": "2016-10-21T00:00:00Z",
-      "cracked": "2017-02-05T00:00:00Z",
-      "cracked_by": [
-        "CPY"
-      ],
-      "store_link": "https://store.steampowered.com/app/1238840",
-      "store_id": "1238840"
     },
     {
       "name": "Football Manager 2017",
@@ -2746,23 +2717,6 @@
       "store_link": "Unavailable"
     },
     {
-      "name": "Star Wars Battlefront II",
-      "normalized_name": "starwarsbattlefrontii",
-      "hypervisor_available": false,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "crack_status": "fully_cracked",
-      "crack_status_desc": "latest update is cracked with all the DLC's",
-      "released": "2017-11-17T00:00:00Z",
-      "cracked": "2019-06-28T00:00:00Z",
-      "cracked_by": [
-        "CODEX",
-        "EMPRESS (Fixed by 0xZeOn)"
-      ],
-      "store_link": "https://store.steampowered.com/app/1237950",
-      "store_id": "1237950"
-    },
-    {
       "name": "Star Ocean: The Last Hope HD Remaster",
       "normalized_name": "staroceanthelasthopehdremaster",
       "hypervisor_available": false,
@@ -3125,22 +3079,6 @@
       ],
       "store_link": "https://steampowered.com/app/872790",
       "store_id": "872790"
-    },
-    {
-      "name": "Battlefield V",
-      "normalized_name": "battlefieldv",
-      "hypervisor_available": false,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "crack_status": "missing_updates",
-      "crack_status_desc": "all DLC's are cracked, but the latest patch is uncracked",
-      "released": "2018-11-20T00:00:00Z",
-      "cracked": "2018-12-12T00:00:00Z",
-      "cracked_by": [
-        "CPY"
-      ],
-      "store_link": "https://store.steampowered.com/app/1238810",
-      "store_id": "1238810"
     },
     {
       "name": "Tourist Bus Simulator",
