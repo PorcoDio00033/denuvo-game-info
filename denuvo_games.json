@@ -538,6 +538,22 @@
       "store_id": "2842040"
     },
     {
+      "name": "Metaphor Re Fantazio",
+      "normalized_name": "metaphorrefantazio",
+      "hypervisor_available": false,
+      "denuvo_assumption": false,
+      "denuvo_assumption_desc": "Confirmed",
+      "crack_status": "fully_cracked",
+      "crack_status_desc": "latest update is cracked with all the DLC's",
+      "released": "2024-10-11T00:00:00Z",
+      "cracked": "2026-12-10T00:00:00Z",
+      "cracked_by": [
+        "voices38"
+      ],
+      "store_link": "https://store.steampowered.com/app/2679460/",
+      "store_id": "2679460"
+    },
+    {
       "name": "City Transport Simulator",
       "normalized_name": "citytransportsimulator",
       "hypervisor_available": false,
@@ -1496,20 +1512,6 @@
       "store_id": "2669320"
     },
     {
-      "name": "Metaphor Re Fantazio",
-      "normalized_name": "metaphorrefantazio",
-      "hypervisor_available": true,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "released": "2024-10-11T00:00:00Z",
-      "bypassed_by": [
-        "Demo Bypass by RikuKH3",
-        "Hypervisor workaround by DenuvOwO"
-      ],
-      "store_link": "https://store.steampowered.com/app/2679460/Metaphor_ReFantazio/",
-      "store_id": "2679460"
-    },
-    {
       "name": "Professional Baseball Spirits 2024/2025",
       "normalized_name": "professionalbaseballspirits20242025",
       "hypervisor_available": true,
@@ -2055,22 +2057,6 @@
       ],
       "store_link": "https://store.steampowered.com/app/1222690",
       "store_id": "1222690"
-    },
-    {
-      "name": "Battlefield Hardline",
-      "normalized_name": "battlefieldhardline",
-      "hypervisor_available": false,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "crack_status": "fully_cracked",
-      "crack_status_desc": "latest update is cracked with all the DLC's",
-      "released": "2015-03-17T00:00:00Z",
-      "cracked": "2015-08-13T00:00:00Z",
-      "cracked_by": [
-        "CPY"
-      ],
-      "store_link": "https://store.steampowered.com/app/1238880",
-      "store_id": "1238880"
     },
     {
       "name": "Metal Gear Solid V: The Phantom Pain",
@@ -3596,14 +3582,6 @@
       "denuvo_assumption": false,
       "denuvo_assumption_desc": "Confirmed",
       "released": "2022-01-20T00:00:00Z"
-    },
-    {
-      "name": "Skull and Bones",
-      "normalized_name": "skullandbones",
-      "hypervisor_available": false,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "released": "2024-02-16T00:00:00Z"
     },
     {
       "name": "OddBallers",
