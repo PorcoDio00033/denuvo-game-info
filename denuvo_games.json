@@ -1944,8 +1944,8 @@
       "store_id": "4084710"
     },
     {
-      "name": "Rayman Origins Enchanced Edition",
-      "normalized_name": "raymanoriginsenchancededition",
+      "name": "Rayman Origins Enhanced Edition",
+      "normalized_name": "raymanoriginsenhancededition",
       "hypervisor_available": true,
       "denuvo_assumption": false,
       "denuvo_assumption_desc": "Confirmed",
