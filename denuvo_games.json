@@ -225,6 +225,22 @@
       "store_id": "1244460"
     },
     {
+      "name": "Persona 4 Arena Ultimax",
+      "normalized_name": "persona4arenaultimax",
+      "hypervisor_available": false,
+      "denuvo_assumption": false,
+      "denuvo_assumption_desc": "Confirmed",
+      "crack_status": "fully_cracked",
+      "crack_status_desc": "latest update is cracked with all the DLC's",
+      "released": "2022-03-17T00:00:00Z",
+      "cracked": "2026-12-14T00:00:00Z",
+      "cracked_by": [
+        "Natsue"
+      ],
+      "store_link": "https://store.steampowered.com/app/1602010",
+      "store_id": "1602010"
+    },
+    {
       "name": "F1 2022",
       "normalized_name": "f12022",
       "hypervisor_available": false,
@@ -946,19 +962,6 @@
       ],
       "store_link": "https://store.steampowered.com/app/1570010",
       "store_id": "1570010"
-    },
-    {
-      "name": "Persona 4 Arena Ultimax",
-      "normalized_name": "persona4arenaultimax",
-      "hypervisor_available": true,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "released": "2022-03-17T00:00:00Z",
-      "bypassed_by": [
-        "Hypervisor workaround by DenuvOwO"
-      ],
-      "store_link": "https://store.steampowered.com/app/1602010",
-      "store_id": "1602010"
     },
     {
       "name": "Warhammer 40,000: Chaos Gate - Daemonhunters",
@@ -1955,6 +1958,72 @@
       ],
       "store_link": "https://store.steampowered.com/app/4084710",
       "store_id": "4084710"
+    },
+    {
+      "name": "Gunjack",
+      "normalized_name": "gunjack",
+      "hypervisor_available": true,
+      "denuvo_assumption": false,
+      "denuvo_assumption_desc": "Confirmed",
+      "released": "2016-03-28T00:00:00Z",
+      "bypassed_by": [
+        "Hypervisor workaround by DenuvOwO"
+      ]
+    },
+    {
+      "name": "Edge of Nowhere",
+      "normalized_name": "edgeofnowhere",
+      "hypervisor_available": true,
+      "denuvo_assumption": false,
+      "denuvo_assumption_desc": "Confirmed",
+      "released": "2016-06-06T00:00:00Z",
+      "bypassed_by": [
+        "Hypervisor workaround by DenuvOwO"
+      ]
+    },
+    {
+      "name": "Damaged core",
+      "normalized_name": "damagedcore",
+      "hypervisor_available": true,
+      "denuvo_assumption": false,
+      "denuvo_assumption_desc": "Confirmed",
+      "released": "2016-08-30T00:00:00Z",
+      "bypassed_by": [
+        "Hypervisor workaround by DenuvOwO"
+      ]
+    },
+    {
+      "name": "Feral Rites",
+      "normalized_name": "feralrites",
+      "hypervisor_available": true,
+      "denuvo_assumption": false,
+      "denuvo_assumption_desc": "Confirmed",
+      "released": "2016-09-13T00:00:00Z",
+      "bypassed_by": [
+        "Hypervisor workaround by DenuvOwO"
+      ]
+    },
+    {
+      "name": "Sniper Elite VR",
+      "normalized_name": "sniperelitevr",
+      "hypervisor_available": true,
+      "denuvo_assumption": false,
+      "denuvo_assumption_desc": "Confirmed",
+      "released": "2021-07-08T00:00:00Z",
+      "bypassed_by": [
+        "Hypervisor workaround by DenuvOwO"
+      ]
+    },
+    {
+      "name": "Zombie Army VR",
+      "normalized_name": "zombiearmyvr",
+      "hypervisor_available": true,
+      "denuvo_assumption": false,
+      "denuvo_assumption_desc": "Confirmed",
+      "released": "2025-05-12T00:00:00Z",
+      "bypassed_by": [
+        "Hypervisor workaround by DenuvOwO"
+      ]
     }
   ],
   "older_cracked_denuvo_games_(2014-2020)": [
@@ -3409,6 +3478,20 @@
       ],
       "store_link": "https://store.steampowered.com/app/2221920",
       "store_id": "2221920"
+    },
+    {
+      "name": "Robinson: The Journey",
+      "normalized_name": "robinsonthejourney",
+      "hypervisor_available": false,
+      "denuvo_assumption": false,
+      "denuvo_assumption_desc": "Confirmed",
+      "crack_status": "fully_cracked",
+      "crack_status_desc": "latest update is cracked with all the DLC's",
+      "released": "2017-02-07T00:00:00Z",
+      "cracked": "2020-02-19T00:00:00Z",
+      "cracked_by": [
+        "c000005"
+      ]
     }
   ],
   "free_to_play_games_that_use_denuvo": [
