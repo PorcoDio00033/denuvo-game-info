@@ -1108,19 +1108,6 @@
       "store_id": "1846380"
     },
     {
-      "name": "Marvel Midnight Suns",
-      "normalized_name": "marvelmidnightsuns",
-      "hypervisor_available": true,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "released": "2022-12-02T00:00:00Z",
-      "bypassed_by": [
-        "Hypervisor workaround by DenuvOwO"
-      ],
-      "store_link": "https://store.steampowered.com/app/368260",
-      "store_id": "368260"
-    },
-    {
       "name": "Persona 3 Portable",
       "normalized_name": "persona3portable",
       "hypervisor_available": true,
@@ -3364,22 +3351,6 @@
       "store_id": "1259970"
     },
     {
-      "name": "Star Wars: Squadrons",
-      "normalized_name": "starwarssquadrons",
-      "hypervisor_available": false,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "crack_status": "fully_cracked",
-      "crack_status_desc": "latest update is cracked with all the DLC's",
-      "released": "2020-10-02T00:00:00Z",
-      "cracked": "2025-11-15T00:00:00Z",
-      "cracked_by": [
-        "voices38"
-      ],
-      "store_link": "https://store.steampowered.com/app/1222730",
-      "store_id": "1222730"
-    },
-    {
       "name": "FIFA 21",
       "normalized_name": "fifa21",
       "hypervisor_available": false,
@@ -3548,14 +3519,6 @@
       "released": "2016-03-15T00:00:00Z"
     },
     {
-      "name": "For Honor",
-      "normalized_name": "forhonor",
-      "hypervisor_available": false,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "released": "2017-02-13T00:00:00Z"
-    },
-    {
       "name": "Anthem",
       "normalized_name": "anthem",
       "hypervisor_available": false,
@@ -3662,6 +3625,22 @@
       "release": "2027-04-08T00:00:00Z"
     },
     {
+      "name": "Injustice 3",
+      "normalized_name": "injustice3",
+      "hypervisor_available": false,
+      "denuvo_assumption": true,
+      "denuvo_assumption_desc": "Assumption",
+      "release": "2027-04-27T00:00:00Z"
+    },
+    {
+      "name": "Back 4 Blood 2",
+      "normalized_name": "back4blood2",
+      "hypervisor_available": false,
+      "denuvo_assumption": true,
+      "denuvo_assumption_desc": "Assumption",
+      "release": "2027-05-27T00:00:00Z"
+    },
+    {
       "name": "Maneater 2",
       "normalized_name": "maneater2",
       "hypervisor_available": false,
@@ -3716,6 +3695,46 @@
       "denuvo_assumption": true,
       "denuvo_assumption_desc": "Assumption",
       "release": "TBA 2027"
+    },
+    {
+      "name": "Kingdom Hearts 4",
+      "normalized_name": "kingdomhearts4",
+      "hypervisor_available": false,
+      "denuvo_assumption": true,
+      "denuvo_assumption_desc": "Assumption",
+      "release": "TBA 2027"
+    },
+    {
+      "name": "Dead Rising Wreckoning",
+      "normalized_name": "deadrisingwreckoning",
+      "hypervisor_available": false,
+      "denuvo_assumption": true,
+      "denuvo_assumption_desc": "Assumption",
+      "release": "TBA 2028"
+    },
+    {
+      "name": "Ace Attorney Next Chapter",
+      "normalized_name": "aceattorneynextchapter",
+      "hypervisor_available": false,
+      "denuvo_assumption": true,
+      "denuvo_assumption_desc": "Assumption",
+      "release": "TBA"
+    },
+    {
+      "name": "Bioshock Remake",
+      "normalized_name": "bioshockremake",
+      "hypervisor_available": false,
+      "denuvo_assumption": true,
+      "denuvo_assumption_desc": "Assumption",
+      "release": "TBA"
+    },
+    {
+      "name": "Bioshock Memento Mori",
+      "normalized_name": "bioshockmementomori",
+      "hypervisor_available": false,
+      "denuvo_assumption": true,
+      "denuvo_assumption_desc": "Assumption",
+      "release": "TBA"
     },
     {
       "name": "Ondeh Ondeh Kaya's Tasty Tale",
