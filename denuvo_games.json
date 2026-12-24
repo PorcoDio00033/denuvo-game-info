@@ -715,22 +715,6 @@
       "store_id": "2928600"
     },
     {
-      "name": "Resident Evil Requiem",
-      "normalized_name": "residentevilrequiem",
-      "hypervisor_available": true,
-      "denuvo_assumption": false,
-      "denuvo_assumption_desc": "Confirmed",
-      "crack_status": "missing_dlc",
-      "crack_status_desc": "the latest DLC or multiple ones are uncracked",
-      "released": "2026-02-27T00:00:00Z",
-      "cracked": "2026-04-09T00:00:00Z",
-      "cracked_by": [
-        "voices38"
-      ],
-      "store_link": "https://store.steampowered.com/app/3764200/",
-      "store_id": "3764200"
-    },
-    {
       "name": "Crimson Desert",
       "normalized_name": "crimsondesert",
       "hypervisor_available": true,
