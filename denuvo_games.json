@@ -715,13 +715,11 @@
       "store_id": "2928600"
     },
     {
-      "name": "Crimson Desert",
+      "name": "Crimson Desert (+)",
       "normalized_name": "crimsondesert",
-      "hypervisor_available": true,
+      "hypervisor_available": false,
       "denuvo_assumption": false,
       "denuvo_assumption_desc": "Confirmed",
-      "crack_status": "missing_dlc",
-      "crack_status_desc": "the latest DLC or multiple ones are uncracked",
       "released": "2026-03-19T00:00:00Z",
       "cracked": "2026-08-04T00:00:00Z",
       "cracked_by": [
