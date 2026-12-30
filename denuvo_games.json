@@ -2613,7 +2613,8 @@
       "cracked": "2017-10-18T00:00:00Z",
       "cracked_by": [
         "CODEPUNKS",
-        "CODEX"
+        "CODEX",
+        "MDT"
       ],
       "store_link": "https://steampowered.com/app/488790",
       "store_id": "488790"
@@ -3358,8 +3359,8 @@
       "store_id": "1313860"
     },
     {
-      "name": "Watch Dogs: Legion *DIRECTX12 ONLY",
-      "normalized_name": "watchdogslegiondirectx12only",
+      "name": "Watch Dogs: Legion",
+      "normalized_name": "watchdogslegion",
       "hypervisor_available": false,
       "denuvo_assumption": false,
       "denuvo_assumption_desc": "Confirmed",
@@ -3369,7 +3370,8 @@
       "released": "2020-10-29T00:00:00Z",
       "cracked": "2022-01-05T00:00:00Z",
       "cracked_by": [
-        "EMPRESS (Fixed by skystar)"
+        "EMPRESS",
+        "MDT"
       ],
       "store_link": "https://store.steampowered.com/app/2239550",
       "store_id": "2239550"
